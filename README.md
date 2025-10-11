@@ -1,2 +1,2 @@
-# analytics_projects
-Data Analysis Projects
+# Supply chain analysis and visualization
+
